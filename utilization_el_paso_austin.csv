@@ -1,0 +1,35 @@
+GROUP_ID,GROUP_NAME,MARKET,INDUSTRY,MEMBERS_USING_ZERO,TOTAL_MEMBERS,ADOPTION_PCT
+G019,Corpus Christi Catering,El Paso,Restaurant,0,4,0
+G007,Perez Retail Co,El Paso,Auto Repair,0,1,0
+G017,Del Rio Transport,El Paso,Retail,0,1,0
+G034,League City Electricians,Austin,Landscaping,0,2,0
+G006,Alamo Daycare Center,Austin,Other,0,2,0
+G005,Martinez Plumbing,El Paso,Auto Repair,0,2,0
+G031,Katy Dry Cleaners,Austin,Landscaping,1,9,11.11
+G047,Wimberley Retreat Center,El Paso,Other,1,6,16.67
+G004,Gulf Coast Cleaning,El Paso,Landscaping,1,6,16.67
+G045,Kyle Auto Glass,Austin,Other,1,6,16.67
+G049,New Braunfels Brewery,El Paso,Landscaping,1,4,25
+G040,Highlands Nursery,Austin,Cleaning Services,1,4,25
+G046,Buda Fence Company,El Paso,Landscaping,1,4,25
+G020,Humble HVAC Services,Austin,Construction,1,4,25
+G026,Abilene Printing Co,Austin,Auto Repair,2,7,28.57
+G023,Lubbock Family Dental,El Paso,Other,1,3,33.33
+G030,Pasadena Welding Supply,Austin,Restaurant,2,6,33.33
+G011,East Austin Diner,El Paso,Cleaning Services,2,6,33.33
+G009,Sunset Construction LLC,El Paso,Plumbing,3,9,33.33
+G016,Cedar Park Childcare,Austin,Other,2,6,33.33
+G036,Dickinson Insurance,El Paso,Daycare,2,5,40
+G024,Midland Courier Services,Austin,Restaurant,6,14,42.86
+G015,Bluebonnet Florists,El Paso,Construction,3,7,42.86
+G050,Seguin Catering Group,El Paso,Daycare,3,7,42.86
+G014,San Jacinto Staffing,El Paso,Construction,2,4,50
+G001,Ortega Family Restaurant,El Paso,Restaurant,2,4,50
+G008,Border Town Bakery,El Paso,Daycare,5,9,55.56
+G003,Lone Star Auto Repair,El Paso,Construction,3,5,60
+G043,Georgetown Lawn Care,El Paso,Retail,3,5,60
+G038,Crosby Security Systems,Austin,Restaurant,3,5,60
+G018,Laredo Packaging Inc,Austin,Plumbing,3,5,60
+G044,Leander Yoga Studio,El Paso,Restaurant,2,3,66.67
+G033,Pearland Pet Grooming,Austin,Other,3,4,75
+G042,Round Rock Bookkeeping,El Paso,Landscaping,4,5,80
